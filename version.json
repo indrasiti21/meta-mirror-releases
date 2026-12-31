@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 334,
-  "versionName": "8.34",
-  "changelog": "Meta Mirror v8.34: auto-klik konfirmasi Uninstall Aplikasi via Aksesibilitas saat remote uninstall dijalankan.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.34/meta-mirror-v8.34-release.apk",
+  "versionCode": 335,
+  "versionName": "8.35",
+  "changelog": "Meta Mirror v8.35: tambah fitur upload gambar pada Pesan Popup Layar & kunci posisi kotak pesan P2P agar tidak bisa digeser.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.35/meta-mirror-v8.35-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
