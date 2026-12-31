@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 325,
-  "versionName": "8.25",
-  "changelog": "Meta Mirror v8.25: tombol Nyalakan Bagikan Layar di tab Remote HP Lain (merah saat aktif, notif jika Aksesibilitas target mati, dan auto-approve jika Aksesibilitas aktif).",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.25/meta-mirror-v8.25-release.apk",
+  "versionCode": 326,
+  "versionName": "8.26",
+  "changelog": "Meta Mirror v8.26: perbaikan Nyalakan Bagikan Layar jarak jauh saat target di mode Standby (Android 11 / Realme) + peluncuran via layanan Aksesibilitas.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.26/meta-mirror-v8.26-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
