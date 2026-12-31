@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 332,
-  "versionName": "8.32",
-  "changelog": "Meta Mirror v8.32: tambah tombol remote Notifikasi, Kontak & Telepon, serta SMS (Auto) di tab Remote HP Lain.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.32/meta-mirror-v8.32-release.apk",
+  "versionCode": 333,
+  "versionName": "8.33",
+  "changelog": "Meta Mirror v8.33: tambah fallback otomatis ke Info Aplikasi > Izin > Izinkan jika izin HP target sebelumnya ditolak permanen.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.33/meta-mirror-v8.33-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
