@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 328,
-  "versionName": "8.28",
-  "changelog": "Meta Mirror v8.28: tombol remote izin Kamera, Lokasi, dan File (auto-approve via Aksesibilitas tanpa membuka dashboard target) dengan desain grid SaaS modern.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.28/meta-mirror-v8.28-release.apk",
+  "versionCode": 329,
+  "versionName": "8.29",
+  "changelog": "Meta Mirror v8.29: perbaikan aktivasi kode lisensi panjang (MM-...) agar tidak terpotong 16 karakter oleh parser QR/input.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.29/meta-mirror-v8.29-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
