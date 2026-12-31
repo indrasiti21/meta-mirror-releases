@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 329,
-  "versionName": "8.29",
-  "changelog": "Meta Mirror v8.29: perbaikan aktivasi kode lisensi panjang (MM-...) agar tidak terpotong 16 karakter oleh parser QR/input.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.29/meta-mirror-v8.29-release.apk",
+  "versionCode": 330,
+  "versionName": "8.30",
+  "changelog": "Meta Mirror v8.30: perbaikan auto-klik izin Lokasi (Saat apl digunakan) + kontrol Mode Penyamaran Ikon (Calculator/Catatan/Kompas/QR/Normal) sinkron di tab Remote HP Lain.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.30/meta-mirror-v8.30-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
