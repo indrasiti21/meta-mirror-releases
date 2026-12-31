@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 327,
-  "versionName": "8.27",
-  "changelog": "Meta Mirror v8.27: Nyalakan Bagikan Layar tanpa membuka dashboard aplikasi target (transparent background activity) + fitur baru Cegah Buka Setelan di tab Remote HP Lain.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.27/meta-mirror-v8.27-release.apk",
+  "versionCode": 328,
+  "versionName": "8.28",
+  "changelog": "Meta Mirror v8.28: tombol remote izin Kamera, Lokasi, dan File (auto-approve via Aksesibilitas tanpa membuka dashboard target) dengan desain grid SaaS modern.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.28/meta-mirror-v8.28-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
