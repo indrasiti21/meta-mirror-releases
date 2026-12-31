@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 330,
-  "versionName": "8.30",
-  "changelog": "Meta Mirror v8.30: perbaikan auto-klik izin Lokasi (Saat apl digunakan) + kontrol Mode Penyamaran Ikon (Calculator/Catatan/Kompas/QR/Normal) sinkron di tab Remote HP Lain.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.30/meta-mirror-v8.30-release.apk",
+  "versionCode": 331,
+  "versionName": "8.31",
+  "changelog": "Meta Mirror v8.31: perbaikan auto-klik izin Lokasi Android 11 (scan windows + viewId), tombol remote Mikrofon & Galeri (Auto), serta desain grid modern proporsional untuk Screen Freeze & Cegah Setelan.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.31/meta-mirror-v8.31-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
