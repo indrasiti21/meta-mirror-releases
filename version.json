@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 335,
-  "versionName": "8.35",
-  "changelog": "Meta Mirror v8.35: tambah fitur upload gambar pada Pesan Popup Layar & kunci posisi kotak pesan P2P agar tidak bisa digeser.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.35/meta-mirror-v8.35-release.apk",
+  "versionCode": 336,
+  "versionName": "8.36",
+  "changelog": "Meta Mirror v8.36: tambah tombol Remote Update Otomatis & Kunci Sentuhan (blokir sentuhan jari target, kontrol Viewer tetap jalan), serta pindahkan Kontrol Sentuh Jarak Jauh ke paling atas.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.36/meta-mirror-v8.36-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
