@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 339,
-  "versionName": "8.39",
-  "changelog": "Meta Mirror v8.39: perbaikan riwayat chat P2P di Viewer, badge pesan masuk di depan ikon karakter mengambang, sembunyikan Back/Home/Recent saat Lock Touch aktif, hapus Screen Freeze, dan tambah tombol remote Anti-Uninstall.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.39/meta-mirror-v8.39-release.apk",
+  "versionCode": 340,
+  "versionName": "8.40",
+  "changelog": "Meta Mirror v8.40: perbaikan remote Anti-Uninstall agar otomatis mengaktifkan Device Admin via Aksesibilitas & sinkron ke switch target.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.40/meta-mirror-v8.40-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
