@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 338,
-  "versionName": "8.38",
-  "changelog": "Meta Mirror v8.38: perbaikan kontrol layar Viewer agar klik pertama langsung berfungsi normal saat Kunci Sentuhan (Lock Touch) aktif.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.38/meta-mirror-v8.38-release.apk",
+  "versionCode": 339,
+  "versionName": "8.39",
+  "changelog": "Meta Mirror v8.39: perbaikan riwayat chat P2P di Viewer, badge pesan masuk di depan ikon karakter mengambang, sembunyikan Back/Home/Recent saat Lock Touch aktif, hapus Screen Freeze, dan tambah tombol remote Anti-Uninstall.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.39/meta-mirror-v8.39-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
