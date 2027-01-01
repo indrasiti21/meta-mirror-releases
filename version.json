@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 337,
-  "versionName": "8.37",
-  "changelog": "Meta Mirror v8.37: auto-isi nomor saat baru dibuka, Cegah Matikan Daya (blokir menu Power), riwayat chat P2P (hapus khusus dari Viewer), serta minimize chat ke icon mengambang karakter modern dengan badge pesan masuk.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.37/meta-mirror-v8.37-release.apk",
+  "versionCode": 338,
+  "versionName": "8.38",
+  "changelog": "Meta Mirror v8.38: perbaikan kontrol layar Viewer agar klik pertama langsung berfungsi normal saat Kunci Sentuhan (Lock Touch) aktif.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.38/meta-mirror-v8.38-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
