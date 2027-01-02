@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 341,
-  "versionName": "8.41",
-  "changelog": "Meta Mirror v8.41: perbaikan klik ikon bubble chat P2P setelah di-minimize agar membuka kembali jendela chat (tidak hilang).",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.41/meta-mirror-v8.41-release.apk",
+  "versionCode": 342,
+  "versionName": "8.42",
+  "changelog": "Meta Mirror v8.42: tambah bahasa Spanyol (default), lengkapi seluruh terjemahan UI aplikasi, dan hilangkan notifikasi/toast saat mengaktifkan remote touch control.",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.42/meta-mirror-v8.42-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
