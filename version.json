@@ -1,8 +1,8 @@
 {
   "success": true,
-  "versionCode": 340,
-  "versionName": "8.40",
-  "changelog": "Meta Mirror v8.40: perbaikan remote Anti-Uninstall agar otomatis mengaktifkan Device Admin via Aksesibilitas & sinkron ke switch target.",
-  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.40/meta-mirror-v8.40-release.apk",
+  "versionCode": 341,
+  "versionName": "8.41",
+  "changelog": "Meta Mirror v8.41: perbaikan klik ikon bubble chat P2P setelah di-minimize agar membuka kembali jendela chat (tidak hilang).",
+  "downloadUrl": "https://github.com/indrasiti21/meta-mirror-releases/releases/download/v8.41/meta-mirror-v8.41-release.apk",
   "apkUrl": "https://meta-mirror-update.pages.dev/meta-mirror.apk"
 }
